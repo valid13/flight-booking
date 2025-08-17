@@ -65,7 +65,6 @@ const SearchForm: FC<SearchFormProps> = ({
     handleSubmit,
     formState: { errors },
   } = searchForm;
-  console.log("errors", errors);
   return (
     <form
       {...props}

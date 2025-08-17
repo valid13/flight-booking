@@ -66,7 +66,6 @@ const SearchFlight = () => {
   };
 
   const onSubmit: SubmitHandler<SearchFlightForm> = (input) => {
-    console.log("Search input:", input);
     mutateDeparture(input, DEFAULT_PAGE);
     if (input.tripType === "round-trip") mutateReturn(input, DEFAULT_PAGE);
   };

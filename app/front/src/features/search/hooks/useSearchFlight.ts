@@ -5,7 +5,7 @@ import type { SearchFlightRequest, SearchFlightResult } from "shared";
 function useSearchFlight(
   options: UseMutationOptions<
     SearchFlightResult,
-    Error, // TODO: Define a specific error type
+    Error,
     SearchFlightRequest
   > = {}
 ) {

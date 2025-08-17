@@ -1,7 +1,5 @@
 import express from "express";
 
-// import type MessageResponse from "../interfaces/message-response.js";
-
 import flightApi from "./flight.js";
 import bookingApi from "./booking.js";
 

@@ -20,7 +20,7 @@ export const searchFlightRequestSchema = paginatedRequestSchema(
   z.object({
     source: z.string().max(3),
     destination: z.string().max(3),
-    departureDate: z.iso.date().transform((dateString) => new Date(dateString)), // z.iso.date() validates YYYY-MM-DD
+    departureDate: z.iso.date().transform((dateString) => new Date(dateString)),
     sortBy: z.enum(["price", "departureTime", "arrivalTime"]).optional(),
     sortOrder: z.enum(["asc", "desc"]).optional(),
   })

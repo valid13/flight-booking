@@ -3,13 +3,7 @@ import type { BookingRequest, BookingResult } from "shared";
 import { createBooking } from "../../../repositories/booking";
 
 function useBooking(
-  options: UseMutationOptions<
-    BookingResult,
-    // Error type:
-    Error,
-    // Variables type (input to mutationFn):
-    BookingRequest
-  > = {}
+  options: UseMutationOptions<BookingResult, Error, BookingRequest> = {}
 ) {
   return useMutation({
     mutationFn: createBooking,
