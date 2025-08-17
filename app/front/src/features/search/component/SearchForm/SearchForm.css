@@ -1,0 +1,14 @@
+.search-flight-form {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  gap: 2vw;
+}
+
+.search-flight-form-options-inputs {
+  display: flex;
+  gap: 1vw;
+}
+.search-flight-form-main-inputs {
+  display: flex;
+  gap: 1vw;
+}

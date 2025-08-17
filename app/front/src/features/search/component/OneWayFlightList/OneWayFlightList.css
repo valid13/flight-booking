@@ -1,0 +1,16 @@
+.one-way-flight-list-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  padding: 5%;
+  gap: 1vw;
+}
+
+.one-way-flight-list-data {
+  flex: 1;
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  gap: 1vw;
+}

@@ -1,0 +1,14 @@
+# dependencies
+node_modules/
+back/node_modules/
+front/node_modules/
+shared/node_modules/
+
+# generated files
+app/**/dist/
+
+### macOS ###
+# General
+.DS_Store
+.AppleDouble
+.LSOverride

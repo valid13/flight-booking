@@ -1,0 +1,8 @@
+.search-flight-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 5%;
+  gap: 1vw;
+}

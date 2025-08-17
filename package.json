@@ -1,0 +1,27 @@
+{
+  "name": "flight-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A flight booking application",
+  "scripts": {
+    "build": "pnpm run --recursive build",
+    "dev": "pnpm run --recursive dev",
+    "lint": "pnpm run --recursive lint",
+    "test": "pnpm run --recursive test"
+  },
+  "keywords": [],
+  "author": "Walid BOUCHAREB",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "zod": "^4.0.17"
+  },
+  "pnpm": {
+    "overrides": {
+      "zod": "^4.0.17"
+    }
+  },
+  "engines": {
+    "pnpm": ">=9.0.0 <10.0.0",
+    "node": ">=16.14.0"
+  }
+}
