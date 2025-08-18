@@ -20,13 +20,13 @@ This project requires Node.js and pnpm as the package manager. see root package.
 > For manual testing, the mock backend uses static flight data for predictable results.  
 > Half of generated flights have:
 >
-> - `departureTime` and `arrivalTime` set to **2025-02-01** (with minute increments for each flight).
+> - `departureTime` and `arrivalTime` set to **2025-08-01** (with minute increments for each flight).
 > - `source` always set to **"JFK"**.
 > - `destination` always set to **"CDG"**.
 
 > The other half have are for return flights with:
 >
-> - `departureTime` and `arrivalTime` set to **2025-02-08** (with minute increments for each flight).
+> - `departureTime` and `arrivalTime` set to **2025-08-08** (with minute increments for each flight).
 > - `source` always set to **"CDG"**.
 > - `destination` always set to **"JFK"**.
 
